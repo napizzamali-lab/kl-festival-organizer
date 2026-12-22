@@ -1,0 +1,10 @@
+{
+  "name": "KL Festival Organizer Simulator",
+  "short_name": "KL Festival",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d1e",
+  "theme_color": "#100d1e",
+  "description": "Bina dan urus festival muzik di Kuala Lumpur."
+}
